@@ -7,7 +7,7 @@ import pytesseract
 from io import BytesIO
 
 # =============== YOUR TOKEN ================
-BOT_TOKEN = "8508152303:AAE8MQQ9F2gHEbIulJz2HWiYSqC3vGi3CSY"
+BOT_TOKEN = "put your token here"
 
 # =============== V2RAYN PROXY ================
 # ✔ HTTP proxy → works without PySocks
@@ -73,3 +73,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
